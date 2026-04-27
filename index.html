@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Televisión</title>
+
+    <style>
+        #contenedor{
+            display: flex;
+            gap: 10px;
+        }
+
+        .tv{
+            border: 1px solid black;
+            padding: 10px;
+            border-radius: 10px;
+            width: 200px;
+        }
+    </style>
+
+</head>
+
+<body>
+    <h1>Televisiones disponibles</h1>
+
+<div id="contenedor"></div>
+
+<script>
+
+fetch("television.json")
+.then(response => response.json())
+.then(televisiones => {
+
+    let contenedor = document.getElementById("contenedor");
+
+    for(let i = 0; i < televisiones.length; i++){
+
+        let tv = televisiones[i];
+
+        let div = document.createElement("div");
+        div.classList.add("tv");
+
+        div.innerHTML =
+            "<h2>" + tv.marca + "</h2>" +
+            "<p>Modelo: " + tv.modelo + "</p>" +
+            "<p>Precio: " + tv.precio + "€</p>" +
+            "<p>Pulgadas: " + tv.pulgadas + "</p>" +
+            "<p>Smart TV: " + (tv.smart_tv ? "Sí" : "No") + "</p>";
+
+        contenedor.appendChild(div);
+    }
+
+});
+
+</script>
+</body>
+</html>

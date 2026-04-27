@@ -1,0 +1,23 @@
+[
+  {
+    "marca": "Samsung",
+    "modelo": "Crystal UHD",
+    "precio": 450,
+    "pulgadas": 55,
+    "smart_tv": true
+  },
+  {
+    "marca": "LG",
+    "modelo": "NanoCell",
+    "precio": 600,
+    "pulgadas": 65,
+    "smart_tv": true
+  },
+  {
+    "marca": "Sony",
+    "modelo": "Bravia",
+    "precio": 750,
+    "pulgadas": 70,
+    "smart_tv": true
+  }
+]
